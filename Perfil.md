@@ -1,19 +1,7 @@
-<h1 align="center">Olá, eu sou [Seu Nome] 👋</h1>
-
 <p align="center">
   <b>Engenheiro da Computação</b> • Desenvolvedor Backend
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/[seu-usuario]">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="mailto:[seu-email]">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-</p>
-
----
 
 ### 🛠️ Tecnologias
 

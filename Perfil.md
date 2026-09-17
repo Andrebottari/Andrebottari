@@ -1,10 +1,3 @@
-<p align="center">
-  <b>Engenheiro da Computação</b> • Desenvolvedor Backend
-</p>
-
-
-### 🛠️ Tecnologias
-
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)

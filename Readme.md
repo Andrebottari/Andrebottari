@@ -31,12 +31,6 @@ Tenho formação em Engenharia de Computação pela UFMT e estudo Engenharia Inf
 
 C · Java · Python · TypeScript · PostgreSQL · MySQL · sistemas e aprendizagem automática
 
-## 📊 Contribuições
-
-<p align="center">
-	<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Calendário 3D das minhas contribuições públicas no GitHub" />
-</p>
-
 ## 📬 Contato
 
 [LinkedIn](https://br.linkedin.com/in/andrebottari)

@@ -31,12 +31,6 @@ I have a background in Computer Engineering from UFMT and am pursuing a master's
 
 C · Java · Python · TypeScript · PostgreSQL · MySQL · systems and machine learning
 
-## 📊 Contributions
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D calendar of my public GitHub contributions" />
-</p>
-
 ## 📬 Contact
 
 [LinkedIn](https://br.linkedin.com/in/andrebottari)
